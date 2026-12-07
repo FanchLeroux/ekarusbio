@@ -78,8 +78,9 @@ fig_dir = config.root_dir / "outputs"
 
 # ---------------------- NGS ---------------------- #
 
-# phot.R4 = [0.670e-6, 0.300e-6, 7.66e12]
-optical_band = "R4"  # optical band of the guide star
+# phot.R = [0.640e-6, 0.150e-6, 4.01e12/cst]
+wavelength = 640e-9  # [m] wavelength of the guide star
+optical_band = "R"  # optical band of the guide star
 n_photons_per_controlled_mode = 4
 
 # ------------------ ATMOSPHERE ----------------- #

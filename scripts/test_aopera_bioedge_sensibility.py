@@ -5,7 +5,7 @@ import time
 import aopera.backend as bk
 
 backend_name = (
-    "gpu"  # "cpu" or "gpu" or "auto" (auto will use GPU if available, otherwise CPU)
+    "auto"  # "cpu" or "gpu" or "auto" (auto will use GPU if available, otherwise CPU)
 )
 bk.set_backend(backend_name)
 
